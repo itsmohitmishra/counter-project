@@ -1,0 +1,23 @@
+body{
+    text-align: center;
+    font-family: Helvetica;
+}
+#countlabel{
+    font-size: 10em;
+    margin: 0;
+    display: block;
+}
+button{
+    background-color: hsl(214, 100%, 74%);
+    color: white;
+    padding: 10px 20px;
+    font-size: 1.6em;
+    transition: background-color 0.25s;
+    cursor: pointer;
+    border-radius: 5px;
+}
+button:hover{
+    background-color: hsl(214, 100%, 56%);
+    
+
+}
